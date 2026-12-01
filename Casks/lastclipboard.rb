@@ -1,6 +1,6 @@
 cask "lastclipboard" do
-  version "1.0.1"
-  sha256 "58688c1d64ae7ee7c73975e89e50a03db4cedfccd0e9aadb5667543693115590"
+  version "1.1.0"
+  sha256 "a36a2ac1e040fb82e5762ae162408637bd8ee0c2fac499ac47334763f3fe5578"
 
   url "https://github.com/lastclipboard/lastclipboard/releases/download/v#{version}/LastClipboard.dmg"
   name "LastClipboard"
